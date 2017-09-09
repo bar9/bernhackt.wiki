@@ -20,7 +20,7 @@ NEM	2.4	1
 
 Monero	1.7	2	0.20	4.00	  
 
-IOTA	1.5		0.01	0.00	0	zentraliziert  
+IOTA	1.5		0.01	0.00	0	centralized 
 
 Ethereum Classic	1.4	0.3	0.01	4.40	
 
