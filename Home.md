@@ -1,6 +1,6 @@
 - Comparison of possible blockchains (Speed (Blocktimes), Security (Size), Price per Transaction))
 
-	Market Cap	-Blocktime	 -Size	-Costs pro 100000 Files	-Remarks  
+	Market Cap	-Blocktime	 -Size	-Transaction Cost	-Remarks  
 
 	$B	min	MB	$  
 
